@@ -1,0 +1,5 @@
+services:
+  scheduler:
+    volumes:
+      - ./dags:/usr/local/airflow/dags:cached
+      - ./include:/usr/local/airflow/dags/include:cached
